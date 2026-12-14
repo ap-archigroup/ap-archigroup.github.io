@@ -1,0 +1,14 @@
+{
+  "name": "ap-archigroup",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "images": "node tools/images.mjs",
+    "import": "node tools/import-ancien-site.mjs",
+    "serve": "node tools/serve.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.0"
+  }
+}

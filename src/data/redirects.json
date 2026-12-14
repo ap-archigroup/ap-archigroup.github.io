@@ -1,0 +1,18 @@
+{
+  "/default_index.html": "/",
+  "/indexEN.html": "/",
+  "/indexRU.html": "/ru/",
+  "/EN/": "/",
+  "/EN/index.html": "/",
+  "/services/architecture.html": "/services/",
+  "/services/constructing.html": "/services/",
+  "/services/furnishing.html": "/services/",
+  "/EN/services/architecture.html": "/services/",
+  "/EN/services/constructing.html": "/services/",
+  "/EN/services/furnishing.html": "/services/",
+  "/RU/services/architecture.html": "/ru/uslugi/",
+  "/RU/services/constructing.html": "/ru/uslugi/",
+  "/RU/services/furnishing.html": "/ru/uslugi/",
+  "/tours/alinanew.html": "/projets/",
+  "/tours/alinanewBIS.html": "/projets/"
+}

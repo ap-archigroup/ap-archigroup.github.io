@@ -1,0 +1,994 @@
+{
+ "agence-immobiliere-vincennes/00": {
+  "w": 570,
+  "h": 400
+ },
+ "agence-immobiliere-vincennes/01": {
+  "w": 1600,
+  "h": 1067
+ },
+ "agence-immobiliere-vincennes/02": {
+  "w": 1600,
+  "h": 1067
+ },
+ "agence-immobiliere-vincennes/03": {
+  "w": 1600,
+  "h": 1067
+ },
+ "agence-immobiliere-vincennes/04": {
+  "w": 1600,
+  "h": 1067
+ },
+ "agence-immobiliere-vincennes/05": {
+  "w": 1600,
+  "h": 1067
+ },
+ "agence-immobiliere-vincennes/06": {
+  "w": 1600,
+  "h": 1067
+ },
+ "agence-immobiliere-vincennes/07": {
+  "w": 1600,
+  "h": 1067
+ },
+ "agence-immobiliere-vincennes/08": {
+  "w": 1600,
+  "h": 1067
+ },
+ "agence-immobiliere-vincennes/09": {
+  "w": 1600,
+  "h": 1067
+ },
+ "agence-immobiliere-vincennes/10": {
+  "w": 1600,
+  "h": 1067
+ },
+ "agence-immobiliere-vincennes/11": {
+  "w": 1600,
+  "h": 1067
+ },
+ "agence-immobiliere-vincennes/12": {
+  "w": 1600,
+  "h": 1067
+ },
+ "appartement-nice/00": {
+  "w": 570,
+  "h": 400
+ },
+ "appartement-nice/01": {
+  "w": 1600,
+  "h": 1200
+ },
+ "appartement-nice/02": {
+  "w": 1600,
+  "h": 1200
+ },
+ "appartement-nice/03": {
+  "w": 1600,
+  "h": 1200
+ },
+ "appartement-nice/04": {
+  "w": 1600,
+  "h": 1200
+ },
+ "appartement-nice/05": {
+  "w": 1600,
+  "h": 1200
+ },
+ "appartement-nice/06": {
+  "w": 1600,
+  "h": 1200
+ },
+ "appartement-nice/07": {
+  "w": 1600,
+  "h": 2133
+ },
+ "appartement-nice/08": {
+  "w": 1600,
+  "h": 2133
+ },
+ "appartement-nice/09": {
+  "w": 1600,
+  "h": 2200
+ },
+ "appartement-nice/10": {
+  "w": 1600,
+  "h": 2133
+ },
+ "appartement-nice/11": {
+  "w": 1600,
+  "h": 2133
+ },
+ "appartement-nice/12": {
+  "w": 1600,
+  "h": 2133
+ },
+ "appartement-nice/13": {
+  "w": 1600,
+  "h": 2133
+ },
+ "appartement-nice/14": {
+  "w": 1600,
+  "h": 2133
+ },
+ "appartement-nice/15": {
+  "w": 1600,
+  "h": 2133
+ },
+ "appartement-nice/16": {
+  "w": 1600,
+  "h": 1200
+ },
+ "appartement-nice/17": {
+  "w": 1600,
+  "h": 2133
+ },
+ "appartement-nice/18": {
+  "w": 1500,
+  "h": 1125
+ },
+ "appartement-nice/19": {
+  "w": 1500,
+  "h": 1125
+ },
+ "appartement-nice/20": {
+  "w": 1500,
+  "h": 1125
+ },
+ "appartement-nice/21": {
+  "w": 1500,
+  "h": 1125
+ },
+ "appartement-nice/22": {
+  "w": 1500,
+  "h": 1125
+ },
+ "appartement-nice/23": {
+  "w": 1500,
+  "h": 1125
+ },
+ "appartement-nice/24": {
+  "w": 1600,
+  "h": 2132
+ },
+ "architecture-interieure-antony/00": {
+  "w": 570,
+  "h": 400
+ },
+ "architecture-interieure-antony/01": {
+  "w": 913,
+  "h": 685
+ },
+ "architecture-interieure-antony/02": {
+  "w": 924,
+  "h": 693
+ },
+ "architecture-interieure-antony/03": {
+  "w": 924,
+  "h": 693
+ },
+ "architecture-interieure-antony/04": {
+  "w": 924,
+  "h": 693
+ },
+ "architecture-interieure-antony/05": {
+  "w": 983,
+  "h": 693
+ },
+ "architecture-interieure-massy/00": {
+  "w": 570,
+  "h": 400
+ },
+ "architecture-interieure-massy/01": {
+  "w": 1500,
+  "h": 1125
+ },
+ "architecture-interieure-massy/02": {
+  "w": 1500,
+  "h": 1125
+ },
+ "architecture-interieure-massy/03": {
+  "w": 1500,
+  "h": 1125
+ },
+ "architecture-interieure-massy/04": {
+  "w": 1500,
+  "h": 1125
+ },
+ "architecture-interieure-massy/05": {
+  "w": 1500,
+  "h": 1125
+ },
+ "architecture-interieure-massy/06": {
+  "w": 1500,
+  "h": 1125
+ },
+ "architecture-interieure-massy/07": {
+  "w": 1500,
+  "h": 1125
+ },
+ "architecture-interieure-massy/08": {
+  "w": 1500,
+  "h": 1125
+ },
+ "architecture-interieure-massy/09": {
+  "w": 1500,
+  "h": 1125
+ },
+ "cafe-ocean-tree-antony/00": {
+  "w": 570,
+  "h": 400
+ },
+ "cafe-ocean-tree-antony/01": {
+  "w": 1500,
+  "h": 1125
+ },
+ "cafe-ocean-tree-antony/02": {
+  "w": 1500,
+  "h": 1125
+ },
+ "cafe-ocean-tree-antony/03": {
+  "w": 1500,
+  "h": 1125
+ },
+ "cafe-ocean-tree-antony/04": {
+  "w": 1500,
+  "h": 1125
+ },
+ "cafe-ocean-tree-antony/05": {
+  "w": 1500,
+  "h": 1125
+ },
+ "cafe-ocean-tree-antony/06": {
+  "w": 1500,
+  "h": 1125
+ },
+ "cafe-ocean-tree-antony/07": {
+  "w": 1500,
+  "h": 1125
+ },
+ "cafe-ocean-tree-antony/08": {
+  "w": 640,
+  "h": 481
+ },
+ "cafe-ocean-tree-antony/09": {
+  "w": 640,
+  "h": 480
+ },
+ "cafe-ocean-tree-antony/10": {
+  "w": 640,
+  "h": 480
+ },
+ "cafe-ocean-tree-antony/11": {
+  "w": 640,
+  "h": 480
+ },
+ "cafe-ocean-tree-antony/12": {
+  "w": 1600,
+  "h": 1200
+ },
+ "cafe-ocean-tree-antony/13": {
+  "w": 1500,
+  "h": 840
+ },
+ "cafe-ocean-tree-antony/14": {
+  "w": 1500,
+  "h": 845
+ },
+ "cafe-ocean-tree-antony/15": {
+  "w": 1500,
+  "h": 1124
+ },
+ "cafe-ocean-tree-antony/16": {
+  "w": 1280,
+  "h": 832
+ },
+ "cafe-ocean-tree-antony/17": {
+  "w": 855,
+  "h": 641
+ },
+ "cafe-ocean-tree-antony/18": {
+  "w": 855,
+  "h": 641
+ },
+ "cafe-ocean-tree-antony/19": {
+  "w": 913,
+  "h": 685
+ },
+ "cafe-ocean-tree-antony/20": {
+  "w": 1280,
+  "h": 832
+ },
+ "cafe-ocean-tree-antony/21": {
+  "w": 909,
+  "h": 641
+ },
+ "chambre-hotel-londres/00": {
+  "w": 570,
+  "h": 400
+ },
+ "chambre-hotel-londres/01": {
+  "w": 1024,
+  "h": 678
+ },
+ "chambre-hotel-londres/02": {
+  "w": 1600,
+  "h": 1118
+ },
+ "chambre-hotel-londres/03": {
+  "w": 1600,
+  "h": 1121
+ },
+ "chambre-hotel-londres/04": {
+  "w": 1600,
+  "h": 1119
+ },
+ "chambre-hotel-londres/05": {
+  "w": 1600,
+  "h": 1119
+ },
+ "chambre-hotel-londres/06": {
+  "w": 1600,
+  "h": 1119
+ },
+ "concours-auberge-jeunesse-syracuse/00": {
+  "w": 1600,
+  "h": 1131
+ },
+ "concours-auberge-jeunesse-syracuse/01": {
+  "w": 1600,
+  "h": 1131
+ },
+ "concours-auberge-jeunesse-syracuse/02": {
+  "w": 1600,
+  "h": 1132
+ },
+ "concours-auberge-jeunesse-syracuse/03": {
+  "w": 1600,
+  "h": 1132
+ },
+ "concours-auberge-jeunesse-syracuse/04": {
+  "w": 1280,
+  "h": 905
+ },
+ "concours-auberge-jeunesse-syracuse/05": {
+  "w": 1280,
+  "h": 960
+ },
+ "concours-pistes-michelin-clermont-ferrand/00": {
+  "w": 1600,
+  "h": 1132
+ },
+ "concours-pistes-michelin-clermont-ferrand/01": {
+  "w": 1600,
+  "h": 1132
+ },
+ "concours-pistes-michelin-clermont-ferrand/02": {
+  "w": 1600,
+  "h": 1132
+ },
+ "concours-pistes-michelin-clermont-ferrand/03": {
+  "w": 1600,
+  "h": 1142
+ },
+ "concours-pistes-michelin-clermont-ferrand/04": {
+  "w": 1600,
+  "h": 1132
+ },
+ "concours-pistes-michelin-clermont-ferrand/05": {
+  "w": 1600,
+  "h": 1098
+ },
+ "concours-pistes-michelin-clermont-ferrand/06": {
+  "w": 1600,
+  "h": 884
+ },
+ "concours-pistes-michelin-clermont-ferrand/07": {
+  "w": 1600,
+  "h": 1044
+ },
+ "extension-maison-piscine-la-celle-saint-cloud/00": {
+  "w": 1600,
+  "h": 900
+ },
+ "extension-maison-piscine-la-celle-saint-cloud/01": {
+  "w": 1600,
+  "h": 900
+ },
+ "extension-maison-piscine-la-celle-saint-cloud/02": {
+  "w": 1600,
+  "h": 1200
+ },
+ "extension-maison-piscine-la-celle-saint-cloud/03": {
+  "w": 1600,
+  "h": 900
+ },
+ "extension-maison-piscine-la-celle-saint-cloud/04": {
+  "w": 1600,
+  "h": 1108
+ },
+ "extension-maison-piscine-la-celle-saint-cloud/05": {
+  "w": 1600,
+  "h": 1108
+ },
+ "extension-maison-piscine-la-celle-saint-cloud/06": {
+  "w": 1179,
+  "h": 867
+ },
+ "extension-maison-piscine-la-celle-saint-cloud/07": {
+  "w": 1564,
+  "h": 1497
+ },
+ "extension-maison-piscine-la-celle-saint-cloud/08": {
+  "w": 1600,
+  "h": 1140
+ },
+ "extension-surelevation-maison-fontenay-aux-roses/00": {
+  "w": 1600,
+  "h": 2000
+ },
+ "extension-surelevation-maison-fontenay-aux-roses/01": {
+  "w": 1600,
+  "h": 2000
+ },
+ "extension-surelevation-maison-fontenay-aux-roses/02": {
+  "w": 1600,
+  "h": 1201
+ },
+ "extension-surelevation-maison-fontenay-aux-roses/03": {
+  "w": 1600,
+  "h": 1108
+ },
+ "extension-surelevation-maison-fontenay-aux-roses/04": {
+  "w": 1600,
+  "h": 1108
+ },
+ "extension-surelevation-maison-fontenay-aux-roses/05": {
+  "w": 1357,
+  "h": 960
+ },
+ "extension-surelevation-maison-fontenay-aux-roses/06": {
+  "w": 1357,
+  "h": 960
+ },
+ "extension-surelevation-maison-fontenay-aux-roses/07": {
+  "w": 1357,
+  "h": 960
+ },
+ "extension-surelevation-maison-fontenay-aux-roses/08": {
+  "w": 1250,
+  "h": 1667
+ },
+ "reamenagement-appartement-asnieres-sur-seine/00": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/01": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/02": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/03": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/04": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/05": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/06": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/07": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/08": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/09": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/10": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/11": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/12": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/13": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/14": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/15": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/16": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/17": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/18": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/19": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-appartement-asnieres-sur-seine/20": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-maison-palaiseau/00": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-maison-palaiseau/01": {
+  "w": 1240,
+  "h": 1753
+ },
+ "reamenagement-maison-palaiseau/02": {
+  "w": 1240,
+  "h": 1753
+ },
+ "reamenagement-maison-palaiseau/03": {
+  "w": 1240,
+  "h": 1753
+ },
+ "reamenagement-maison-palaiseau/04": {
+  "w": 1240,
+  "h": 1753
+ },
+ "reamenagement-maison-palaiseau/05": {
+  "w": 1240,
+  "h": 1753
+ },
+ "reamenagement-maison-palaiseau/06": {
+  "w": 1240,
+  "h": 1753
+ },
+ "reamenagement-maison-palaiseau/07": {
+  "w": 1240,
+  "h": 1753
+ },
+ "reamenagement-maison-palaiseau/08": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-maison-palaiseau/09": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-maison-palaiseau/10": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-maison-palaiseau/11": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-maison-palaiseau/12": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-maison-palaiseau/13": {
+  "w": 1600,
+  "h": 1132
+ },
+ "reamenagement-maison-palaiseau/14": {
+  "w": 1600,
+  "h": 1132
+ },
+ "renovation-appartement-massy/00": {
+  "w": 1600,
+  "h": 1324
+ },
+ "renovation-appartement-massy/01": {
+  "w": 1440,
+  "h": 1800
+ },
+ "renovation-appartement-massy/02": {
+  "w": 1440,
+  "h": 1800
+ },
+ "renovation-appartement-massy/03": {
+  "w": 1440,
+  "h": 1800
+ },
+ "renovation-appartement-massy/04": {
+  "w": 1440,
+  "h": 1800
+ },
+ "renovation-appartement-massy/05": {
+  "w": 1440,
+  "h": 1800
+ },
+ "renovation-appartement-massy/06": {
+  "w": 1600,
+  "h": 2134
+ },
+ "renovation-appartement-massy/07": {
+  "w": 1600,
+  "h": 2133
+ },
+ "renovation-appartement-massy/08": {
+  "w": 1600,
+  "h": 2133
+ },
+ "renovation-appartement-massy/09": {
+  "w": 1600,
+  "h": 2133
+ },
+ "renovation-appartement-massy/10": {
+  "w": 1440,
+  "h": 1800
+ },
+ "renovation-appartement-massy/11": {
+  "w": 1600,
+  "h": 2133
+ },
+ "renovation-appartement-paris/00": {
+  "w": 570,
+  "h": 400
+ },
+ "renovation-appartement-paris/01": {
+  "w": 1500,
+  "h": 1125
+ },
+ "renovation-appartement-paris/02": {
+  "w": 1500,
+  "h": 1125
+ },
+ "renovation-appartement-paris/03": {
+  "w": 1500,
+  "h": 1125
+ },
+ "renovation-appartement-paris/04": {
+  "w": 1500,
+  "h": 1125
+ },
+ "renovation-appartement-paris/05": {
+  "w": 1500,
+  "h": 1125
+ },
+ "renovation-appartement-paris/06": {
+  "w": 1500,
+  "h": 1125
+ },
+ "renovation-appartement-paris/07": {
+  "w": 1500,
+  "h": 1125
+ },
+ "renovation-appartement-paris/08": {
+  "w": 1500,
+  "h": 1125
+ },
+ "renovation-appartement-paris/09": {
+  "w": 1600,
+  "h": 2132
+ },
+ "renovation-appartement-paris/10": {
+  "w": 1600,
+  "h": 2132
+ },
+ "renovation-extension-nogent-sur-marne/00": {
+  "w": 1600,
+  "h": 1123
+ },
+ "renovation-extension-nogent-sur-marne/01": {
+  "w": 1600,
+  "h": 1080
+ },
+ "renovation-extension-nogent-sur-marne/02": {
+  "w": 1500,
+  "h": 1125
+ },
+ "renovation-extension-nogent-sur-marne/03": {
+  "w": 1500,
+  "h": 1125
+ },
+ "renovation-extension-nogent-sur-marne/04": {
+  "w": 1500,
+  "h": 1125
+ },
+ "renovation-extension-nogent-sur-marne/05": {
+  "w": 1500,
+  "h": 1125
+ },
+ "renovation-extension-nogent-sur-marne/06": {
+  "w": 1500,
+  "h": 1125
+ },
+ "renovation-extension-nogent-sur-marne/07": {
+  "w": 1500,
+  "h": 1125
+ },
+ "renovation-extension-nogent-sur-marne/08": {
+  "w": 1600,
+  "h": 1188
+ },
+ "renovation-extension-nogent-sur-marne/09": {
+  "w": 1600,
+  "h": 1108
+ },
+ "renovation-extension-nogent-sur-marne/10": {
+  "w": 1600,
+  "h": 1108
+ },
+ "renovation-extension-nogent-sur-marne/11": {
+  "w": 1600,
+  "h": 1190
+ },
+ "renovation-extension-nogent-sur-marne/12": {
+  "w": 1600,
+  "h": 1108
+ },
+ "renovation-extension-nogent-sur-marne/13": {
+  "w": 1600,
+  "h": 946
+ },
+ "renovation-extension-nogent-sur-marne/14": {
+  "w": 1600,
+  "h": 1579
+ },
+ "renovation-extension-nogent-sur-marne/15": {
+  "w": 1600,
+  "h": 537
+ },
+ "renovation-extension-nogent-sur-marne/16": {
+  "w": 1600,
+  "h": 970
+ },
+ "renovation-extension-nogent-sur-marne/17": {
+  "w": 1280,
+  "h": 943
+ },
+ "renovation-maison-massy-2014/00": {
+  "w": 570,
+  "h": 400
+ },
+ "renovation-maison-massy-2014/01": {
+  "w": 913,
+  "h": 685
+ },
+ "renovation-maison-massy-2014/02": {
+  "w": 924,
+  "h": 693
+ },
+ "renovation-maison-massy-2014/03": {
+  "w": 924,
+  "h": 693
+ },
+ "renovation-maison-massy-2014/04": {
+  "w": 924,
+  "h": 693
+ },
+ "renovation-maison-massy-2014/05": {
+  "w": 865,
+  "h": 649
+ },
+ "renovation-maison-massy-2014/06": {
+  "w": 988,
+  "h": 693
+ },
+ "renovation-maison-massy-2014/07": {
+  "w": 979,
+  "h": 693
+ },
+ "renovation-saint-ouen/00": {
+  "w": 570,
+  "h": 400
+ },
+ "renovation-saint-ouen/01": {
+  "w": 924,
+  "h": 693
+ },
+ "renovation-saint-ouen/02": {
+  "w": 924,
+  "h": 693
+ },
+ "renovation-saint-ouen/03": {
+  "w": 924,
+  "h": 693
+ },
+ "renovation-saint-ouen/04": {
+  "w": 924,
+  "h": 693
+ },
+ "renovation-saint-ouen/05": {
+  "w": 924,
+  "h": 693
+ },
+ "surelevation-extension-maison-seine-et-marne/00": {
+  "w": 570,
+  "h": 400
+ },
+ "surelevation-extension-maison-seine-et-marne/01": {
+  "w": 1600,
+  "h": 900
+ },
+ "surelevation-extension-maison-seine-et-marne/02": {
+  "w": 1600,
+  "h": 900
+ },
+ "surelevation-extension-maison-seine-et-marne/03": {
+  "w": 1600,
+  "h": 900
+ },
+ "surelevation-extension-maison-seine-et-marne/04": {
+  "w": 1600,
+  "h": 900
+ },
+ "surelevation-extension-maison-seine-et-marne/05": {
+  "w": 1600,
+  "h": 900
+ },
+ "surelevation-extension-maison-seine-et-marne/06": {
+  "w": 1529,
+  "h": 806
+ },
+ "surelevation-extension-maison-seine-et-marne/07": {
+  "w": 1280,
+  "h": 975
+ },
+ "surelevation-extension-villa-eze/00": {
+  "w": 570,
+  "h": 400
+ },
+ "surelevation-extension-villa-eze/01": {
+  "w": 1267,
+  "h": 862
+ },
+ "surelevation-extension-villa-eze/02": {
+  "w": 1206,
+  "h": 904
+ },
+ "surelevation-extension-villa-eze/03": {
+  "w": 1208,
+  "h": 945
+ },
+ "surelevation-extension-villa-eze/04": {
+  "w": 1600,
+  "h": 1200
+ },
+ "surelevation-extension-villa-eze/05": {
+  "w": 1600,
+  "h": 1108
+ },
+ "surelevation-extension-villa-eze/06": {
+  "w": 1600,
+  "h": 1108
+ },
+ "surelevation-maison-massy/00": {
+  "w": 570,
+  "h": 400
+ },
+ "surelevation-maison-massy/01": {
+  "w": 1280,
+  "h": 853
+ },
+ "surelevation-maison-massy/02": {
+  "w": 1280,
+  "h": 853
+ },
+ "surelevation-maison-massy/03": {
+  "w": 1280,
+  "h": 853
+ },
+ "surelevation-maison-massy/04": {
+  "w": 1600,
+  "h": 1067
+ },
+ "surelevation-maison-massy/05": {
+  "w": 1080,
+  "h": 705
+ },
+ "villa-la-tranche-sur-mer/00": {
+  "w": 570,
+  "h": 400
+ },
+ "villa-la-tranche-sur-mer/01": {
+  "w": 1600,
+  "h": 1084
+ },
+ "villa-la-tranche-sur-mer/02": {
+  "w": 1600,
+  "h": 1083
+ },
+ "villa-la-tranche-sur-mer/03": {
+  "w": 1600,
+  "h": 1084
+ },
+ "villa-la-tranche-sur-mer/04": {
+  "w": 1600,
+  "h": 1083
+ },
+ "villa-la-tranche-sur-mer/05": {
+  "w": 1600,
+  "h": 1084
+ },
+ "villa-la-tranche-sur-mer/06": {
+  "w": 1600,
+  "h": 1084
+ },
+ "villa-la-tranche-sur-mer/07": {
+  "w": 1600,
+  "h": 1066
+ },
+ "villa-la-tranche-sur-mer/08": {
+  "w": 1600,
+  "h": 1066
+ },
+ "villa-la-tranche-sur-mer/09": {
+  "w": 1600,
+  "h": 1066
+ },
+ "villa-la-tranche-sur-mer/10": {
+  "w": 1600,
+  "h": 1066
+ },
+ "villa-la-tranche-sur-mer/11": {
+  "w": 1600,
+  "h": 1066
+ },
+ "villa-la-tranche-sur-mer/12": {
+  "w": 1600,
+  "h": 1066
+ },
+ "villa-la-tranche-sur-mer/13": {
+  "w": 1600,
+  "h": 1084
+ },
+ "villa-la-tranche-sur-mer/14": {
+  "w": 1600,
+  "h": 1083
+ },
+ "villa-la-tranche-sur-mer/15": {
+  "w": 1500,
+  "h": 1000
+ },
+ "villa-la-tranche-sur-mer/16": {
+  "w": 1500,
+  "h": 1000
+ },
+ "villa-la-tranche-sur-mer/17": {
+  "w": 1500,
+  "h": 1000
+ },
+ "villa-la-tranche-sur-mer/18": {
+  "w": 1500,
+  "h": 1000
+ },
+ "villa-la-tranche-sur-mer/19": {
+  "w": 1600,
+  "h": 1083
+ },
+ "villa-la-tranche-sur-mer/20": {
+  "w": 1500,
+  "h": 1016
+ }
+}

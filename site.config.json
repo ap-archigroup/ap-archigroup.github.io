@@ -1,0 +1,23 @@
+{
+  "name": "Alina Payet",
+  "brand": "AP ArchiGroup",
+  "jobTitle": "Architecte",
+  "baseUrl": "https://ap-archigroup.com",
+  "basePath": "",
+  "phone": "06 24 12 55 98",
+  "email": "alina_payet@hotmail.com",
+  "address": "8 impasse des Ifs",
+  "postalCode": "91300",
+  "city": "Massy",
+  "region": "Essonne",
+  "lat": null,
+  "lng": null,
+  "mapsUrl": "",
+  "googleBusinessUrl": "",
+  "ordreArchitectes": "",
+  "siret": "",
+  "assurance": "",
+  "areaServed": ["Massy", "Palaiseau", "Antony", "Orsay", "Igny", "Verrières-le-Buisson", "Chilly-Mazarin", "Wissous", "Champlan", "Saclay", "Gif-sur-Yvette", "Bures-sur-Yvette", "Villebon-sur-Yvette", "Longjumeau", "Essonne", "Hauts-de-Seine"],
+  "sameAs": [],
+  "languages": ["Français", "Русский", "English"]
+}

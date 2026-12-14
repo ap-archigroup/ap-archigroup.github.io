@@ -1,0 +1,30 @@
+# TODO – demandes et informations à fournir
+
+Alina : écrivez ici vos demandes et vos réponses, en vrac. Les points traités seront retirés.
+
+## Informations à fournir (bloquant pour la mise en ligne)
+- [ ] Numéro d’inscription à l’Ordre des architectes (obligatoire pour porter le titre d’« architecte » publiquement et pour les mentions légales).
+- [ ] SIRET, forme juridique (micro-entreprise, EURL, SARL…) et nom exact de l’entreprise (« AP ArchiGroup » ?).
+- [ ] Assureur responsabilité civile professionnelle / décennale (mention obligatoire).
+- [ ] L’adresse 8 impasse des Ifs, 91300 Massy reçoit-elle du public ? (si c’est un domicile : on peut afficher « Massy » seulement, mais le SEO local est meilleur avec une adresse complète).
+- [ ] Téléphone 06 24 12 55 98 et e-mail alina_payet@hotmail.com toujours valables ? (une adresse @ap-archigroup.com inspirerait plus confiance : à créer ?)
+- [ ] Une photo portrait professionnelle (page Agence).
+- [ ] Les chiffres de l’ancien site (146 clients, 158 projets…) : à garder ? à mettre à jour ?
+- [ ] Langues parlées avec les clients : le site est maintenant en **français et en russe**. Merci de relire les pages russes (accueil, проекты, услуги, о нас, контакты) : ton, vocabulaire, et l’argument « русскоговорящий архитектор во Франции ».
+- [ ] Les visuels des projets sont surtout des perspectives 3D : pour chaque projet, est-il **réalisé** ? Avez-vous des photos réelles (avant / après) ?
+
+## Projets à confirmer
+- [ ] Publier le projet d’hôtel aux îles Kouriles (Russie, 2022) ? oui / non
+- [ ] Publier les anciens projets en Ukraine et Russie (2008–2013 : Kirovske, Dnipropetrovsk, banque à Moscou, Burger King à Sotchi) ? oui / non / en une seule page « archives »
+- [ ] Pour chaque projet de priorité 1, remplir la **fiche projet** (voir GUIDE-ARTICLES.md § 5) : Palaiseau, Massy appartement, Massy surélévation, Fontenay-aux-Roses, La Celle-Saint-Cloud, Asnières, Café Ocean Tree à Antony.
+- [ ] Accord des clients pour la publication des photos (surtout La Celle-Saint-Cloud : le nom du client apparaissait dans l’ancien dossier).
+- [ ] Projets récents (2024–2026) non présents sur l’ancien site ? Envoyer les photos.
+
+## Hors site (à faire par la cliente ou le développeur — très important pour Google)
+- [ ] **Google Business Profile** : créer ou récupérer la fiche « AP ArchiGroup – Alina Payet, architecte », catégorie « Architecte », mêmes nom/adresse/téléphone que le site, 20+ photos de projets, lien vers https://ap-archigroup.com.
+- [ ] Demander un **avis Google** à chaque client satisfait (le facteur n°1 du classement local).
+- [ ] Fiche annuaire de l’Ordre des architectes à jour, avec le lien du site.
+- [ ] Profils Houzz / Archidvisor / PagesJaunes avec exactement le même nom, adresse, téléphone.
+- [ ] Après la mise en ligne : Google Search Console + Bing Webmaster Tools (le développeur s’en charge).
+- [ ] Instagram / LinkedIn : liens à ajouter dans le site ?
+- [ ] Public russophone : être présente dans les groupes et annuaires « Русские во Франции / в Париже » (Facebook, Telegram, VK…) avec le lien https://ap-archigroup.com/ru/.

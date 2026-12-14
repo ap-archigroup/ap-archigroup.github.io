@@ -244,6 +244,9 @@ ${contact ? `<p><a class="more-link" href="${href(contact)}">${t.contactLine}</a
     ? [p, other].map(q => `<link rel="alternate" hreflang="${q.lang}" href="${abs(q.path)}">`).join('') +
       `<link rel="alternate" hreflang="x-default" href="${abs((p.lang === 'fr' ? p : other).path)}">` : '';
   const legal = find(p.lang, 'mentions-legales') || find('fr', 'mentions-legales');
+  // Pied de page : n’afficher que les informations professionnelles réellement fournies (voir TODO.md).
+  const footPro = [cfg.ordreArchitectes && `${t.ordre} : ${cfg.ordreArchitectes}`, cfg.siret && `SIRET : ${cfg.siret}`]
+    .filter(Boolean).map(esc).join('<br>');
   const ogimg = p.image && images[p.image] ? imgUrl(p.image) : abs('/img/og-default.jpg');
   const html = sub(tpl, {
     lang: p.lang, subset: p.lang === 'ru' ? 'cyrillic' : 'latin', css, nav, langswitch: sw, alternates, content: typo(body, p.lang), title: esc(p.title), description: esc(p.description),
@@ -251,7 +254,7 @@ ${contact ? `<p><a class="more-link" href="${href(contact)}">${t.contactLine}</a
     jsonld: jsonld(p, url), preload: (p.type === 'projet' || p.type === 'article' || p.hero) ? preload(p.hero || p.image) : '',
     robots: live(p) ? 'index,follow,max-image-preview:large' : 'noindex,follow',
     home: `${cfg.basePath}${t.prefix}/`, tagline: t.tagline, skip: t.skip, menuLabel: t.menu,
-    legal: legal ? `<a href="${href(legal)}">${t.legal}</a>` : '', ordreLabel: t.ordre, zone: t.zone, ...VARS,
+    legal: legal ? `<a href="${href(legal)}">${t.legal}</a>` : '', ordreLabel: t.ordre, zone: t.zone, footPro: footPro ? `<p>${footPro}</p>` : '', ...VARS,
   });
   return sub(html, VARS); // second passage : variables écrites dans le contenu des pages
 }

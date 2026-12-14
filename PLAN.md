@@ -14,17 +14,18 @@ Ancien site (source des photos et textes, ne pas réutiliser son code) : `git@gi
 - ✅ 12 projets FR + RU (textes courts et prudents, **à enrichir** avec les fiches projet de la cliente) : Palaiseau, Massy appartement, Massy surélévation, Fontenay-aux-Roses, La Celle-Saint-Cloud, La Tranche-sur-Mer, Èze, Seine-et-Marne, Michelin, Syracuse, Asnières, Ocean Tree.
 - ⚠️ Pas encore de dépôt git local ni de branche distante (phase 0).
 - ⚠️ La plupart des visuels sont des **perspectives 3D**, pas des photos de chantier livré : ne jamais écrire « réalisé » sans confirmation de la cliente.
+- ✅ **Mise en ligne le 14/12/2026** : dépôt initialisé sur `main`, ancien site conservé dans le tag `ancien-site-2026`, GitHub Pages publié par GitHub Actions, domaine `ap-archigroup.com` et HTTPS déjà en place.
 
 `node build.mjs` affiche aujourd’hui ~74 avertissements, tous attendus : textes de projets < 250 mots, photos sans légende, `À COMPLÉTER`. Ils guident les phases ci-dessous.
 
 ---
 
-## Phase 0 — Dépôt git
-- [ ] `git init -b refonte` ; vérifier que `.gitignore` exclut `dist/ node_modules/ _originaux/ planche*.jpg`.
-- [ ] Copier `.github/workflows/deploy.yml` depuis isabelle-cuchet (`node-version: 22`, déclenché sur `main`).
-- [ ] `git remote add origin git@github.com:ap-archigroup/ap-archigroup.github.io.git` ; premier commit ; `git push -u origin refonte`. **Ne rien pousser sur `main` avant la phase 7.**
+## Phase 0 — Dépôt git (terminée le 14/12/2026)
+- [x] `git init -b main` ; `.gitignore` exclut `dist/ node_modules/ _originaux/ planche*.jpg`.
+- [x] `.github/workflows/deploy.yml` (node 22, déclenché sur `main`).
+- [x] `git remote add origin git@github.com:ap-archigroup/ap-archigroup.github.io.git` ; premier commit ; push sur `main` (mise en ligne directe demandée par la cliente).
 
-**Acceptation** : `public/img` est commité (≈ 51 Mo, pas les originaux), `git status` propre.
+**Acceptation** : `public/img` est commité (≈ 45 Mo, pas les originaux), `git status` propre.
 
 ## Phase 1 — Légendes des photos (gros levier Google Images)
 Pour chaque projet de `src/fr/projets/` :
@@ -80,11 +81,11 @@ Aujourd’hui `services.html` est une page hub avec ancres (`#extension`, `#sure
 - [ ] Vérifier dans Search Console (si l’ancienne propriété existe) et avec `site:ap-archigroup.com` les anciennes URL indexées ; compléter `redirects.json`.
 
 ## Phase 7 — Bascule en production (**accord explicite de l’utilisateur avant chaque étape**)
-1. Taguer l’ancien site : `git fetch origin main && git tag ancien-site-2026 origin/main && git push origin ancien-site-2026`.
-2. Remplacer `main` par `refonte` (fusion `--allow-unrelated-histories` en gardant `refonte`, ou `push --force-with-lease` **uniquement avec accord écrit**).
-3. GitHub › Settings › Pages : *Source = GitHub Actions*, *Custom domain* = `ap-archigroup.com`, *Enforce HTTPS*.
-4. DNS : A `@` → 185.199.108–111.153 ; CNAME `www` → `ap-archigroup.github.io.` (normalement déjà en place).
-5. Search Console (propriété Domaine) : soumettre `sitemap.xml`, demander l’indexation des accueils FR/RU et des services. Bing Webmaster Tools : import depuis Search Console. Yandex Webmaster : utile pour le public russophone.
+1. [x] Taguer l’ancien site : tag `ancien-site-2026` poussé le 14/12/2026 (archives téléchargeables depuis GitHub).
+2. [x] Remplacer `main` par la refonte (`push --force-with-lease`, accord donné le 14/12/2026).
+3. [x] GitHub › Settings › Pages : *Source = GitHub Actions*, *Custom domain* = `ap-archigroup.com`, *Enforce HTTPS* (vérifié via l’API le 14/12/2026).
+4. [x] DNS : A `@` → 185.199.108–111.153 ; CNAME `www` → `ap-archigroup.github.io.` (déjà en place, vérifié).
+5. [ ] Search Console (propriété Domaine) : soumettre `sitemap.xml`, demander l’indexation des accueils FR/RU et des services. Bing Webmaster Tools : import depuis Search Console. Yandex Webmaster : utile pour le public russophone.
 
 ## Phase 8 — Après lancement (récurrent)
 - 2 articles par mois (FR et RU en alternance) via `IDEES-ARTICLES.md`.

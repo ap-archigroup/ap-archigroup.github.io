@@ -37,7 +37,8 @@ Pour chaque projet de `src/fr/projets/` :
 **Acceptation** : plus aucun avertissement « sans légende/alt » ni « alt en double ».
 
 ## Phase 2 — Projets restants
-Projets présents dans `_originaux/` et `public/img/` mais sans page : `renovation-maison-massy-2014`, `architecture-interieure-massy`, `architecture-interieure-antony`, `renovation-extension-nogent-sur-marne`, `renovation-appartement-paris`, `agence-immobiliere-vincennes`, `appartement-nice`, `renovation-saint-ouen`, `chambre-hotel-londres`. Titres d’origine : ancien dépôt `projects/projects.json`.
+Projets présents dans `_originaux/` et `public/img/` mais sans page : `renovation-maison-massy-2014`, `architecture-interieure-massy`, `architecture-interieure-antony`, `renovation-extension-nogent-sur-marne`, `renovation-appartement-paris`, `appartement-nice`, `renovation-saint-ouen`, `chambre-hotel-londres`. Titres d’origine : ancien dépôt `projects/projects.json`.
+- [x] `agence-immobiliere-vincennes` : page FR + RU créée le 14/12/2026 d’après les documents de la cliente (plan RDC, planches façade, photomontage, 13 perspectives 3D), avec légendes des photos.
 - [ ] Créer `src/fr/projets/<slug>.html` puis `src/ru/projets/<slug>.html` sur le modèle des 12 existants (catégorie, ville, année, `order` à la suite, `featured: false`, `related` ×2, légendes).
 - [ ] `hotel-iles-kouriles` (dans `_originaux/_hotel-iles-kouriles/`, ignoré) et les projets Ukraine/Russie 2008–2013 (non importés) : **uniquement si la cliente dit oui dans `TODO.md`**. Pour activer : renommer le dossier sans `_`, `npm run images -- hotel-iles-kouriles`.
 - [ ] Quand la cliente renvoie une **fiche projet** (GUIDE-ARTICLES.md § 5) : réécrire le texte (250–600 mots : programme, contraintes, réponse architecturale, matériaux, mission), FR puis RU, retirer les `À COMPLÉTER` correspondants et la ligne de `TODO.md`.

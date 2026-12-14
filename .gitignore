@@ -3,3 +3,7 @@ node_modules/
 _originaux/
 .DS_Store
 planche*.jpg
+/*.jpg
+/*.JPG
+/*.jpeg
+/*.png

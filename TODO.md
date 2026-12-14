@@ -4,8 +4,8 @@ Alina : écrivez ici vos demandes et vos réponses, en vrac. Les points traités
 
 ## Informations à fournir (bloquant pour la mise en ligne)
 - [ ] Numéro d’inscription à l’Ordre des architectes IDF S17454
-- [ ] SIRET, forme juridique (micro-entreprise, EURL, SARL…) et nom exact de l’entreprise (« AP ArchiGroup » ?).
-- [ ] Assureur responsabilité civile professionnelle / décennale (mention obligatoire).
+- [ ] SAS AP-ARCHIGROUP Siret 81039259700011 Siren 810392597 Code APE 711Z
+- [ ] Assurance décennale La Mutuelle des architectes de France 
 - [ ] L’adresse 8 impasse des Ifs, 91300 Massy reçoit-elle du public ? (si c’est un domicile : on peut afficher « Massy » seulement, mais le SEO local est meilleur avec une adresse complète).
 - [ ] Téléphone 06 24 12 55 98 et e-mail alina_payet@hotmail.com toujours valables ? (une adresse @ap-archigroup.com inspirerait plus confiance : à créer ?)
 - [ ] Une photo portrait professionnelle (page Agence).

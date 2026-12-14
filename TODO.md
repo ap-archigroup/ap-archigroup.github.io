@@ -1,9 +1,9 @@
 # TODO – demandes et informations à fournir
 
-Alina : écrivez ici vos demandes et vos réponses, en vrac. Les points traités seront retirés.
+Alina : écrivez ici vos demandes et vos réponses, en vrac. Les points traités seront retirés. Je viens de mettre le numero, merci de le rajouter dans le site
 
 ## Informations à fournir (bloquant pour la mise en ligne)
-- [ ] Numéro d’inscription à l’Ordre des architectes (obligatoire pour porter le titre d’« architecte » publiquement et pour les mentions légales).
+- [ ] Numéro d’inscription à l’Ordre des architectes IDF S17454
 - [ ] SIRET, forme juridique (micro-entreprise, EURL, SARL…) et nom exact de l’entreprise (« AP ArchiGroup » ?).
 - [ ] Assureur responsabilité civile professionnelle / décennale (mention obligatoire).
 - [ ] L’adresse 8 impasse des Ifs, 91300 Massy reçoit-elle du public ? (si c’est un domicile : on peut afficher « Massy » seulement, mais le SEO local est meilleur avec une adresse complète).

@@ -1,6 +1,7 @@
 {
   "name": "Alina Payet",
   "brand": "AP ArchiGroup",
+  "legalName": "AP-ARCHIGROUP",
   "jobTitle": "Architecte",
   "baseUrl": "https://ap-archigroup.com",
   "basePath": "",
@@ -14,9 +15,11 @@
   "lng": null,
   "mapsUrl": "",
   "googleBusinessUrl": "",
-  "ordreArchitectes": "",
-  "siret": "",
-  "assurance": "",
+  "ordreArchitectes": "S17454",
+  "siret": "81039259700011",
+  "siren": "810392597",
+  "ape": "71.11Z",
+  "assurance": "La Mutuelle des architectes de France (MAF)",
   "areaServed": ["Massy", "Palaiseau", "Antony", "Orsay", "Igny", "Verrières-le-Buisson", "Chilly-Mazarin", "Wissous", "Champlan", "Saclay", "Gif-sur-Yvette", "Bures-sur-Yvette", "Villebon-sur-Yvette", "Longjumeau", "Essonne", "Hauts-de-Seine"],
   "sameAs": [],
   "languages": ["Français", "Русский", "English"]

@@ -260,8 +260,9 @@ ${contact ? `<p><a class="more-link" href="${href(contact)}">${t.contactLine}</a
 }
 // Variables utilisables partout (gabarit et contenus) : {{phone}}, {{email}}, {{mapsUrl}}…
 const VARS = {
-  name: cfg.name, brand: cfg.brand, phone: cfg.phone, phoneHref: '+33' + cfg.phone.replace(/\s/g, '').slice(1), email: cfg.email,
+  name: cfg.name, brand: cfg.brand, legalName: cfg.legalName || cfg.brand, phone: cfg.phone, phoneHref: '+33' + cfg.phone.replace(/\s/g, '').slice(1), email: cfg.email,
   address: cfg.address, postalCode: cfg.postalCode, city: cfg.city, ordre: cfg.ordreArchitectes || '—', siret: cfg.siret || '—',
+  siren: cfg.siren || '', ape: cfg.ape || '', assurance: cfg.assurance || '',
   mapsUrl: cfg.mapsUrl || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${cfg.address} ${cfg.postalCode} ${cfg.city}`)}`,
   year: String(new Date().getFullYear()), base: cfg.basePath,
 };

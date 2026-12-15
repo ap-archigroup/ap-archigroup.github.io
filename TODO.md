@@ -21,6 +21,7 @@ Alina : écrivez ici vos demandes et vos réponses, en vrac. Les points traités
 - [ ] Maison à Nogent-sur-Marne : confirmer l’année (ancien site : 2014 ; planches : 2018), les surfaces, la mission, les contraintes, les matériaux et le statut du projet (réalisé ou non).
 - [ ] Villa à Èze : confirmer si le projet est réalisé et si la maison d’invités et la piscine sont construites.
 - [ ] Appartement à Nice : confirmer la mission exacte et la relation entre les deux séries de photos.
+- [ ] Maison à Camblanes-et-Meynac, près de Bordeaux : envoyer les photos et confirmer l’année, les travaux précis, les matériaux, la mission détaillée et le statut final du chantier avant publication.
 - [ ] Projets récents (2024–2026) non présents sur l’ancien site ? Envoyer les photos.
 
 ## Hors site (à faire par la cliente ou le développeur — très important pour Google)

@@ -16,7 +16,6 @@ Alina : écrivez ici vos demandes et vos réponses, en vrac. Les points traités
 - [ ] Pour chaque projet de priorité 1, remplir la **fiche projet** (voir GUIDE-ARTICLES.md § 5) : Palaiseau, Massy appartement, Massy surélévation, Fontenay-aux-Roses, La Celle-Saint-Cloud, Asnières, Café Ocean Tree à Antony.
 - [ ] Accord des clients pour la publication des photos (surtout La Celle-Saint-Cloud : le nom du client apparaissait dans l’ancien dossier).
 - [ ] Centre médical Châtenay-Malabry : surface totale du projet, nombre de cabinets et date de livraison des travaux ? (la page est déjà en ligne avec les photos marquées « réalisation »).
-- [ ] Noiseau : année, surface et statut du projet (réalisé ou non) ?
 - [ ] Projets récents (2024–2026) non présents sur l’ancien site ? Envoyer les photos.
 
 ## Hors site (à faire par la cliente ou le développeur — très important pour Google)

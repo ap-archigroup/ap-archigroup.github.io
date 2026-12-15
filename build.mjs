@@ -62,6 +62,7 @@ for (const lang of LANGS) for (const [coll, type] of Object.entries(COLL)) {
     m[1].split(/\r?\n/).forEach(l => { const i = l.indexOf(':'); if (i > 0 && !l.trim().startsWith('#')) p[l.slice(0, i).trim()] = l.slice(i + 1).trim(); });
     p.slug ??= key === 'accueil' ? '' : key;
     p.related = (p.related || '').split(',').map(s => s.trim()).filter(Boolean);
+    p.photosExclude = (p.photosExclude || '').split(',').map(s => s.trim()).filter(Boolean);
     p.draft = p.statut === 'brouillon';
     p.featured = p.featured === 'true';
     p.order = +(p.order || 99);
@@ -109,7 +110,7 @@ const preload = (ref, { wide = false, sizes = '100vw' } = {}) => {
   const srcset = imageWidths(ref, wide).map(v => `${imgPath(ref, v.nominal, 'avif')} ${v.w}w`).join(', ');
   return `<link rel="preload" as="image" type="image/avif" imagesrcset="${srcset}" imagesizes="${sizes}" fetchpriority="high">`;
 };
-const galleryRefs = p => Object.keys(images).filter(k => k.startsWith(p.photos + '/') && !k.endsWith('/00') && k !== p.image).sort();
+const galleryRefs = p => Object.keys(images).filter(k => k.startsWith(p.photos + '/') && !k.endsWith('/00') && k !== p.image && !p.photosExclude.includes(k)).sort();
 function legends(p) {
   const out = {};
   const m = p.body.match(/<!--LEGENDES\s*([\s\S]*?)-->/);

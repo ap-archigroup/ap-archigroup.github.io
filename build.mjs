@@ -162,7 +162,7 @@ function jsonld(p, url) {
   const g = [];
   if (p.type === 'page' && (p.key === 'accueil' || p.key === 'contact')) {
     const biz = { '@context': 'https://schema.org', '@type': 'ProfessionalService', '@id': cfg.baseUrl + '/#agence',
-      name: `${cfg.brand} – ${cfg.name}, ${p.lang === 'ru' ? 'архитектор' : 'архитектор'}`, description: p.description, url, inLanguage: p.lang,
+      name: `${cfg.brand} – ${cfg.name}, ${p.lang === 'ru' ? 'архитектор' : 'architecte'}`, description: p.description, url, inLanguage: p.lang,
       telephone: '+33' + cfg.phone.replace(/\s/g, '').slice(1), email: cfg.email, image: abs('/img/og-default.jpg'),
       address: { '@type': 'PostalAddress', streetAddress: cfg.address, postalCode: cfg.postalCode, addressLocality: cfg.city, addressRegion: cfg.region, addressCountry: 'FR' },
       areaServed: cfg.areaServed.map(name => ({ '@type': 'City', name })), knowsLanguage: cfg.languages, founder: person };
@@ -298,7 +298,7 @@ for (const [from, to] of Object.entries(redirects)) {
     warn(`redirects.json : « ${from} » écraserait une page du site, ignorée`); continue;
   }
   write(file,
-    `<!doctype html><html lang="fr"><meta charset="utf-8"><title>Redirection</title><meta name="robots" content="noindex"><link rel="canonical" href="${target}"><meta http-equiv="refresh" content="0;url=${cfg.basePath}${to}"><p><a href="${abs(to)}">${target}</a></p></html>`);
+    `<!doctype html><html lang="fr"><meta charset="utf-8"><title>Redirection</title><meta name="robots" content="noindex"><link rel="canonical" href="${target}"><meta http-equiv="refresh" content="0;url=${cfg.basePath}${to}"><p><a href="${cfg.basePath}${to}">${target}</a></p></html>`);
 }
 
 // 404

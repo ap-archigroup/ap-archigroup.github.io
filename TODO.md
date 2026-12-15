@@ -6,7 +6,6 @@ Alina : écrivez ici vos demandes et vos réponses, en vrac. Les points traités
 - [ ] L’adresse 8 impasse des Ifs, 91300 Massy reçoit-elle du public ? (si c’est un domicile : on peut afficher « Massy » seulement, mais le SEO local est meilleur avec une adresse complète).
 - [ ] Téléphone 06 24 12 55 98 et e-mail alina_payet@hotmail.com toujours valables ? (une adresse @ap-archigroup.com inspirerait plus confiance : à créer ?)
 - [ ] Une photo portrait professionnelle (page Agence).
-- [ ] Vidéo de présentation d’Alina (page À propos) : envoyer le fichier ou le lien (YouTube, Vimeo, Instagram…).
 - [ ] Les chiffres de l’ancien site (146 clients, 158 projets…) : à garder ? à mettre à jour ?
 - [ ] Langues parlées avec les clients : le site est maintenant en **français et en russe**. Merci de relire les pages russes (accueil, проекты, услуги, о нас, контакты) : ton, vocabulaire, et l’argument « русскоговорящий архитектор во Франции ».
 - [ ] Les visuels des projets sont surtout des perspectives 3D : pour chaque projet, est-il **réalisé** ? Avez-vous des photos réelles (avant / après) ?
@@ -20,7 +19,7 @@ Alina : écrivez ici vos demandes et vos réponses, en vrac. Les points traités
 - [ ] Maison dans le Val-de-Marne : commune exacte, année, surface et statut du projet (réalisé ou non) ?
 - [ ] Maison à Nogent-sur-Marne : confirmer l’année (ancien site : 2014 ; planches : 2018), les surfaces, la mission, les contraintes, les matériaux et le statut du projet (réalisé ou non).
 - [ ] Villa à Èze : confirmer si le projet est réalisé et si la maison d’invités et la piscine sont construites.
-- [ ] Appartement à Nice : confirmer la surface, la mission exacte, les matériaux et la relation entre les deux séries de photos.
+- [ ] Appartement à Nice : confirmer la mission exacte et la relation entre les deux séries de photos.
 - [ ] Projets récents (2024–2026) non présents sur l’ancien site ? Envoyer les photos.
 
 ## Hors site (à faire par la cliente ou le développeur — très important pour Google)

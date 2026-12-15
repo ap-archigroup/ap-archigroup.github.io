@@ -1,1 +1,1 @@
-Fichier temporaire à retirer.
+suppression

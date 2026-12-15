@@ -16,5 +16,7 @@
   "/tours/alinanew.html": "/projets/",
   "/tours/alinanewBIS.html": "/projets/",
   "/projets/surelevation-extension-maison-seine-et-marne/": "/projets/surelevation-extension-maison-val-de-marne/",
-  "/ru/proekty/surelevation-extension-maison-seine-et-marne/": "/ru/proekty/surelevation-extension-maison-val-de-marne/"
+  "/ru/proekty/surelevation-extension-maison-seine-et-marne/": "/ru/proekty/surelevation-extension-maison-val-de-marne/",
+  "/a-propos/": "/agence/",
+  "/ru/ob-aline/": "/ru/o-nas/"
 }

@@ -96,6 +96,7 @@ p{margin:0 0 1.1em}
 @media (min-width:760px){.gallery{grid-template-columns:1fr 1fr;align-items:start}}
 .gallery figure,.inline,.lead{margin:0}
 .gallery img{width:100%}
+.gallery img[src*="renovation-extension-nogent-sur-marne-03-"]{aspect-ratio:1500/795;object-fit:cover}
 figcaption{font-size:.85rem;color:var(--ink-soft);margin-top:.5rem}
 .zoom{display:block;cursor:zoom-in}
 .article{padding-top:clamp(2rem,5vw,3.5rem);padding-bottom:3rem}

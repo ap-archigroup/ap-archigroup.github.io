@@ -18,6 +18,7 @@ Alina : écrivez ici vos demandes et vos réponses, en vrac. Les points traités
 - [ ] Centre médical Châtenay-Malabry : surface totale du projet, nombre de cabinets et date de livraison des travaux ? (la page est déjà en ligne avec les photos marquées « réalisation »).
 - [ ] Maison dans le Val-de-Marne : commune exacte, année, surface et statut du projet (réalisé ou non) ?
 - [ ] Maison à Nogent-sur-Marne : confirmer l’année (ancien site : 2014 ; planches : 2018), les surfaces, la mission, les contraintes, les matériaux et le statut du projet (réalisé ou non).
+- [ ] Villa à Èze : confirmer si le projet est réalisé et si la maison d’invités et la piscine sont construites.
 - [ ] Projets récents (2024–2026) non présents sur l’ancien site ? Envoyer les photos.
 
 ## Hors site (à faire par la cliente ou le développeur — très important pour Google)

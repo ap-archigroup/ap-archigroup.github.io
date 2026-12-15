@@ -73,7 +73,8 @@
  "appartement-nice/01": {
   "w": 1600,
   "h": 1200,
-  "srcW": 4032
+  "srcW": 4032,
+  "wide": true
  },
  "appartement-nice/02": {
   "w": 1600,

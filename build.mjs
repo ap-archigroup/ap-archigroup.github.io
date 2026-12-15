@@ -80,23 +80,36 @@ const live = p => !p.draft && p.noindex !== 'true';
 const href = p => cfg.basePath + p.path;
 
 // ---------- Images ----------
-function picture(ref, alt, { sizes = '100vw', lazy = true, square = false, link = false } = {}) {
+const imageWidths = (ref, wide = false) => {
+  const d = images[ref], srcW = d.srcW || d.w;
+  const list = wide && d.wide && srcW > 1600 ? [480, 960, 1600, 2400] : [480, 960, 1600];
+  const out = [];
+  for (const nominal of list) {
+    const w = Math.min(nominal, srcW);
+    if (out.length && out[out.length - 1].w === w) continue;
+    out.push({ nominal, w });
+  }
+  return out;
+};
+const imgPath = (ref, nominal, ext) => {
+  const [dir, n] = ref.split('/');
+  return `${cfg.basePath}/img/${dir}/${dir}-${n}-${nominal}.${ext}`;
+};
+function picture(ref, alt, { sizes = '100vw', lazy = true, square = false, link = false, wide = false } = {}) {
   const d = images[ref];
   if (!d) { warn(`image inconnue « ${ref} » (lancer npm run images ?)`); return ''; }
-  const [dir, n] = ref.split('/');
-  const u = w => `${cfg.basePath}/img/${dir}/${dir}-${n}-${w}.webp`;
-  const ws = [480, 960, 1600].map(w => Math.min(w, d.w)).filter((w, i, a) => a.indexOf(w) === i);
-  const srcset = [480, 960, 1600].slice(0, ws.length).map((w, i) => `${u(w)} ${ws[i]}w`).join(', ');
-  const img = `<img src="${u(960)}" srcset="${srcset}" sizes="${sizes}" width="${d.w}" height="${d.h}" alt="${esc(alt)}"${lazy ? ' loading="lazy" decoding="async"' : ' fetchpriority="high"'}${square ? ' class="sq"' : ''}>`;
-  return link ? `<a href="${u(1600)}" class="zoom">${img}</a>` : img;
+  const vs = imageWidths(ref, wide);
+  const set = ext => vs.map(v => `${imgPath(ref, v.nominal, ext)} ${v.w}w`).join(', ');
+  const img = `<img src="${imgPath(ref, 960, 'webp')}" srcset="${set('webp')}" sizes="${sizes}" width="${d.w}" height="${d.h}" alt="${esc(alt)}"${lazy ? ' loading="lazy" decoding="async"' : ' fetchpriority="high"'}${square ? ' class="sq"' : ''}>`;
+  const pic = `<picture><source type="image/avif" srcset="${set('avif')}" sizes="${sizes}">${img}</picture>`;
+  return link ? `<a href="${imgPath(ref, 1600, 'webp')}" class="zoom">${pic}</a>` : pic;
 }
-const preload = ref => {
+const preload = (ref, { wide = false, sizes = '100vw' } = {}) => {
   const d = images[ref]; if (!d) return '';
-  const [dir, n] = ref.split('/');
-  const ws = [480, 960, 1600].map(w => Math.min(w, d.w));
-  return `<link rel="preload" as="image" imagesrcset="${[480, 960, 1600].map((w, i) => `${cfg.basePath}/img/${dir}/${dir}-${n}-${w}.webp ${ws[i]}w`).join(', ')}" imagesizes="100vw" fetchpriority="high">`;
+  const srcset = imageWidths(ref, wide).map(v => `${imgPath(ref, v.nominal, 'avif')} ${v.w}w`).join(', ');
+  return `<link rel="preload" as="image" type="image/avif" imagesrcset="${srcset}" imagesizes="${sizes}" fetchpriority="high">`;
 };
-const galleryRefs = p => Object.keys(images).filter(k => k.startsWith(p.photos + '/') && !k.endsWith('/00')).sort();
+const galleryRefs = p => Object.keys(images).filter(k => k.startsWith(p.photos + '/') && !k.endsWith('/00') && k !== p.image).sort();
 function legends(p) {
   const out = {};
   const m = p.body.match(/<!--LEGENDES\s*([\s\S]*?)-->/);
@@ -125,7 +138,7 @@ function shortcodes(p, body) {
     })
     .replace(/<!--CONSEILS(?::(\d+))?-->/g, (_, n) => artList(articlesOf(p.lang).slice(0, n ? +n : undefined)))
     .replace(/<!--IMG:([\w-]+\/\d+)\|([^>]*?)-->/g, (_, ref, alt) => `<figure class="inline">${picture(ref, typo(alt, p.lang), { sizes: '(min-width:800px) 720px, 100vw', link: true })}</figure>`)
-    .replace(/<!--IMGHERO-->/g, () => p.hero ? picture(p.hero, p.heroalt || p.title, { lazy: false }) : '')
+    .replace(/<!--IMGHERO-->/g, () => p.hero ? picture(p.hero, p.heroalt || p.title, { lazy: false, wide: true }) : '')
     .replace(/<!--LEGENDES[\s\S]*?-->/g, '');
 }
 
@@ -219,7 +232,7 @@ function render(p) {
     body = `<article class="project"><header class="wrap head">
 <nav class="crumbs" aria-label="${t.crumbs}"><a href="${cfg.basePath}${t.prefix}/">${t.home}</a> / <a href="${href(find(p.lang, 'projets') || find('fr', 'projets'))}">${t.projectsTitle}</a></nav>
 <p class="label">${esc(meta(p))}</p><h1>${esc(p.title)}</h1>${p.mission ? `<p class="label">${esc(p.mission)}${p.surface ? ' · ' + esc(p.surface) : ''}</p>` : ''}</header>
-<div class="hero-img">${picture(p.image, p.alt || p.title, { lazy: false })}</div>
+<div class="hero-img">${picture(p.image, p.alt || p.title, { lazy: false, wide: true })}</div>
 <div class="wrap"><div class="prose">${shortcodes(p, body)}${svc ? `<p><a class="more-link" href="${href(svc)}">${t.seeService} : ${esc(svc.nav || svc.title)}</a></p>` : ''}</div></div>
 ${sim.length ? `<aside class="wrap section"><p class="label">${t.similar}</p>${grid(sim)}</aside>` : ''}</article>`;
   } else if (p.type === 'article') {
@@ -251,7 +264,9 @@ ${contact ? `<p><a class="more-link" href="${href(contact)}">${t.contactLine}</a
   const html = sub(tpl, {
     lang: p.lang, subset: p.lang === 'ru' ? 'cyrillic' : 'latin', css, nav, langswitch: sw, alternates, content: typo(body, p.lang), title: esc(p.title), description: esc(p.description),
     canonical: url, ogimage: ogimg, ogtype: p.type === 'article' ? 'article' : 'website', locale: t.locale,
-    jsonld: jsonld(p, url), preload: (p.type === 'projet' || p.type === 'article' || p.hero) ? preload(p.hero || p.image) : '',
+    jsonld: jsonld(p, url), preload: p.type === 'projet' ? preload(p.image, { wide: true })
+      : p.type === 'article' ? (p.image ? preload(p.image, { sizes: '(min-width:800px) 720px, 100vw' }) : '')
+      : p.hero ? preload(p.hero, { wide: true }) : '',
     robots: live(p) ? 'index,follow,max-image-preview:large' : 'noindex,follow',
     home: `${cfg.basePath}${t.prefix}/`, tagline: t.tagline, skip: t.skip, menuLabel: t.menu,
     legal: legal ? `<a href="${href(legal)}">${t.legal}</a>` : '', ordreLabel: t.ordre, zone: t.zone, footPro: footPro ? `<p>${footPro}</p>` : '', ...VARS,

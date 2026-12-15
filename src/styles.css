@@ -10,6 +10,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans);font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased}
 @media (min-width:960px){body{font-size:1.125rem}}
 img{max-width:100%;height:auto;display:block;background:var(--line)}
+picture{display:block}
 a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
 a:hover{color:var(--accent)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}

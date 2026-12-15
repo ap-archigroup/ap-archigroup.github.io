@@ -7,7 +7,7 @@ Ancien site (source des photos et textes, ne pas réutiliser son code) : `git@gi
 ## État au 14/12/2026 (fait par l’agent « meta »)
 
 - ✅ `build.mjs` bilingue FR/RU, zéro dépendance : collections, `{{u:cle}}`, galeries automatiques + `LEGENDES`, brouillons, `hreflang`, JSON-LD (ProfessionalService, Person, CreativeWork, Article, BreadcrumbList), sitemap avec images et alternates, redirections, 404, contrôles SEO.
-- ✅ `tools/images.mjs` (sharp) : 248 photos → `public/img/<projet>/<projet>-NN-{480,960,1600}.webp` (51 Mo) + `src/data/images.json`. `tools/import-ancien-site.mjs` (table ancien dossier → slug). `tools/planche.mjs` (planche contact pour regarder les photos). `tools/serve.mjs` (prévisualisation).
+- ✅ `tools/images.mjs` (sharp) : photos → `public/img/<projet>/<projet>-NN-{480,960,1600}.{avif,webp}` (+ variante `2400` pour les couvertures et héros dont l’original dépasse 1600 px) + `src/data/images.json` (`w`, `h`, `srcW`, `wide`). `tools/import-ancien-site.mjs` (table ancien dossier → slug). `tools/planche.mjs` (planche contact pour regarder les photos). `tools/serve.mjs` (prévisualisation).
 - ✅ Polices auto-hébergées latin + cyrillique, `src/template.html`, `src/styles.css` (charte `DESIGN.md`), favicon, `apple-touch-icon.png`, `og-default.jpg`, `CNAME`, `redirects.json`.
 - ✅ Pages FR : accueil, projets, services, agence, contact, mentions légales (noindex), conseils (brouillon tant qu’il n’y a pas d’article).
 - ✅ Pages RU : accueil, proekty, uslugi, o-nas, kontakty.

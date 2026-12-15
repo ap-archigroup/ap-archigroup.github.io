@@ -10,7 +10,7 @@ Objectif : **référencement Google local, Google Images et longue traîne** aut
 
 ```bash
 npm install               # une seule fois (installe sharp pour les images)
-npm run images            # _originaux/ → public/img/ (WebP) + src/data/images.json
+npm run images            # _originaux/ → public/img/ (AVIF + WebP) + src/data/images.json
 node build.mjs            # génère dist/ + avertissements SEO (zéro dépendance)
 npm run serve             # prévisualisation : http://localhost:8080/  (russe : /ru/)
 ```
@@ -20,7 +20,7 @@ npm run serve             # prévisualisation : http://localhost:8080/  (russe :
 ```
 site.config.json          nom, adresse, téléphone, n° Ordre, SIRET, villes desservies… (source unique)
 build.mjs                 bilingue FR/RU : pages, galeries, hreflang, sitemap (avec images), JSON-LD, redirections, contrôles SEO
-tools/images.mjs          optimisation des photos (sharp) — local uniquement
+tools/images.mjs          optimisation des photos (sharp : AVIF + repli WebP, 480/960/1600 + 2400 pour les héros) — local uniquement
 tools/planche.mjs         planche contact pour regarder les photos d’un projet
 tools/import-ancien-site.mjs  import unique depuis l’ancien dépôt (déjà fait)
 tools/serve.mjs           serveur de prévisualisation
@@ -37,8 +37,8 @@ Même nom de fichier dans `src/fr/` et `src/ru/` = même page traduite (hreflang
 
 ## Ajouter un projet
 
-1. Créer `_originaux/<slug>/` et y mettre les photos nommées `00.jpg` (couverture), `01.jpg`, `02.jpg`…
-2. `npm run images`
+1. Créer `_originaux/<slug>/` et y mettre les photos nommées `00.jpg` (couverture), `01.jpg`, `02.jpg`… (si `00` fait moins de 1600 px de large, choisir une autre photo du dossier via `image: <slug>/NN` dans le frontmatter des deux pages projet).
+2. `npm run images` (AVIF + WebP ; la variante 2400 px est réservée aux couvertures et héros dont l’original dépasse 1600 px)
 3. Créer `src/fr/projets/<slug>.html` puis `src/ru/projets/<slug>.html` (modèle : `PLAN.md` annexe), avec un bloc `LEGENDES` décrivant chaque photo (`node tools/planche.mjs project planche.jpg <slug>` pour les voir).
 4. `node build.mjs` → corriger les avertissements → commit → push.
 

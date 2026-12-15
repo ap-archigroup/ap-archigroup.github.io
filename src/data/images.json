@@ -305,51 +305,64 @@
  },
  "centre-medical-chatenay-malabry/00": {
   "w": 1600,
-  "h": 1300
+  "h": 1300,
+  "srcW": 2000,
+  "wide": true
  },
  "centre-medical-chatenay-malabry/01": {
   "w": 1600,
-  "h": 2000
+  "h": 2000,
+  "srcW": 1600
  },
  "centre-medical-chatenay-malabry/02": {
   "w": 1600,
-  "h": 2000
+  "h": 2000,
+  "srcW": 1600
  },
  "centre-medical-chatenay-malabry/03": {
   "w": 1536,
-  "h": 1024
+  "h": 1024,
+  "srcW": 1536
  },
  "centre-medical-chatenay-malabry/04": {
   "w": 1536,
-  "h": 1024
+  "h": 1024,
+  "srcW": 1536
  },
  "centre-medical-chatenay-malabry/05": {
   "w": 800,
-  "h": 1000
+  "h": 1000,
+  "srcW": 800
  },
  "centre-medical-chatenay-malabry/06": {
   "w": 1600,
-  "h": 2000
+  "h": 2000,
+  "srcW": 1600
  },
  "centre-medical-chatenay-malabry/07": {
   "w": 1536,
-  "h": 1024
+  "h": 1024,
+  "srcW": 1536
  },
  "centre-medical-chatenay-malabry/08": {
   "w": 1536,
-  "h": 1024
+  "h": 1024,
+  "srcW": 1536
  },
  "centre-medical-chatenay-malabry/09": {
   "w": 1536,
-  "h": 1024
+  "h": 1024,
+  "srcW": 1536
  },
  "centre-medical-chatenay-malabry/10": {
   "w": 1536,
-  "h": 1024
+  "h": 1024,
+  "srcW": 1536
  },
  "centre-medical-chatenay-malabry/11": {
   "w": 1536,
-  "h": 1024
+  "h": 1024,
+  "srcW": 1536
  },
  "chambre-hotel-londres/00": {
   "w": 570,

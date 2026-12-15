@@ -6,6 +6,7 @@ Alina : écrivez ici vos demandes et vos réponses, en vrac. Les points traités
 - [ ] L’adresse 8 impasse des Ifs, 91300 Massy reçoit-elle du public ? (si c’est un domicile : on peut afficher « Massy » seulement, mais le SEO local est meilleur avec une adresse complète).
 - [ ] Téléphone 06 24 12 55 98 et e-mail alina_payet@hotmail.com toujours valables ? (une adresse @ap-archigroup.com inspirerait plus confiance : à créer ?)
 - [ ] Une photo portrait professionnelle (page Agence).
+- [ ] Vidéo de présentation d’Alina (page À propos) : envoyer le fichier ou le lien (YouTube, Vimeo, Instagram…).
 - [ ] Les chiffres de l’ancien site (146 clients, 158 projets…) : à garder ? à mettre à jour ?
 - [ ] Langues parlées avec les clients : le site est maintenant en **français et en russe**. Merci de relire les pages russes (accueil, проекты, услуги, о нас, контакты) : ton, vocabulaire, et l’argument « русскоговорящий архитектор во Франции ».
 - [ ] Les visuels des projets sont surtout des perspectives 3D : pour chaque projet, est-il **réalisé** ? Avez-vous des photos réelles (avant / après) ?

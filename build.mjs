@@ -158,7 +158,7 @@ function jsonld(p, url) {
     if (cfg.sameAs.length || cfg.googleBusinessUrl) biz.sameAs = [...cfg.sameAs, cfg.googleBusinessUrl].filter(Boolean);
     g.push(biz);
   }
-  if (p.key === 'agence') g.push({ '@context': 'https://schema.org', ...person, '@type': 'Person', mainEntityOfPage: url });
+  if (p.key === 'agence' || p.key === 'a-propos') g.push({ '@context': 'https://schema.org', ...person, '@type': 'Person', ...(p.key === 'a-propos' && { url }), mainEntityOfPage: url });
   if (p.type === 'projet') g.push({ '@context': 'https://schema.org', '@type': 'CreativeWork', name: p.title, description: p.description,
     url, inLanguage: p.lang, creator: person, ...(p.annee && { dateCreated: p.annee }),
     ...(p.ville && { locationCreated: { '@type': 'Place', name: p.ville } }),

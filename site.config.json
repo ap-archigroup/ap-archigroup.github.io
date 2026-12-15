@@ -21,6 +21,6 @@
   "ape": "71.11Z",
   "assurance": "La Mutuelle des architectes de France (MAF)",
   "areaServed": ["Massy", "Palaiseau", "Antony", "Orsay", "Igny", "Verrières-le-Buisson", "Chilly-Mazarin", "Wissous", "Champlan", "Saclay", "Gif-sur-Yvette", "Bures-sur-Yvette", "Villebon-sur-Yvette", "Longjumeau", "Essonne", "Hauts-de-Seine"],
-  "sameAs": [],
+  "sameAs": ["https://www.instagram.com/ap_archigroup/"],
   "languages": ["Français", "Русский", "English"]
 }

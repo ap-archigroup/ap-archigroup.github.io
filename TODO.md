@@ -24,6 +24,7 @@ Alina : écrivez ici vos demandes et vos réponses, en vrac. Les points traités
 - [ ] Maison à Camblanes-et-Meynac, près de Bordeaux : envoyer les photos et confirmer l’année, les travaux précis, les matériaux, la mission détaillée et le statut final du chantier avant publication.
 - [ ] Maison ancienne au centre-ville de Massy (2014) : confirmer la surface totale, la mission exacte et le statut du projet (réalisé ou non).
 - [ ] Transformation d’une maison individuelle à Massy avec un ancien café : envoyer les photos et confirmer l’année, la surface, la solution retenue pour apporter la lumière naturelle dans la chambre et la salle de bain, les matériaux, la mission détaillée et le statut du projet.
+- [ ] Projet de l’extension d’une maison à Saint Ouen : confirmer l’année, la surface, les matériaux, la mission détaillée et le statut du projet (réalisé ou non).
 - [ ] Projets récents (2024–2026) non présents sur l’ancien site ? Envoyer les photos.
 
 ## Hors site (à faire par la cliente ou le développeur — très important pour Google)

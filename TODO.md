@@ -22,6 +22,7 @@ Alina : écrivez ici vos demandes et vos réponses, en vrac. Les points traités
 - [ ] Villa à Èze : confirmer si le projet est réalisé et si la maison d’invités et la piscine sont construites.
 - [ ] Appartement à Nice : confirmer la mission exacte et la relation entre les deux séries de photos.
 - [ ] Maison à Camblanes-et-Meynac, près de Bordeaux : envoyer les photos et confirmer l’année, les travaux précis, les matériaux, la mission détaillée et le statut final du chantier avant publication.
+- [ ] Maison ancienne au centre-ville de Massy (2014) : confirmer la surface totale, la mission exacte et le statut du projet (réalisé ou non).
 - [ ] Projets récents (2024–2026) non présents sur l’ancien site ? Envoyer les photos.
 
 ## Hors site (à faire par la cliente ou le développeur — très important pour Google)

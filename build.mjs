@@ -16,17 +16,17 @@ const warn = m => warnings.push(m);
 // ---------- Textes d'interface ----------
 const T = {
   fr: { locale: 'fr_FR', prefix: '', projets: 'projets', conseils: 'conseils', home: 'Accueil', skip: 'Aller au contenu',
-    tagline: 'Architecte · Massy', projectsTitle: 'Projets', adviceTitle: 'Conseils', similar: 'Projets similaires',
+    tagline: 'Architecte DPLG · Massy', projectsTitle: 'Projets', adviceTitle: 'Conseils', similar: 'Projets similaires',
     more: 'Pour aller plus loin', author: `${cfg.name}, architecte à ${cfg.city}`, contactLine: 'Un projet ? Parlons-en',
     draft: 'Brouillon – non publié, invisible pour Google', photo: 'photo', menu: 'Navigation principale', crumbs: 'Fil d’Ariane',
-    langName: 'Français', ordre: 'N° Ordre des architectes', siret: 'SIRET', legal: 'Mentions légales', zone: 'Massy, Palaiseau, Essonne et Île-de-France',
+    langName: 'Français', ordre: 'N° Ordre des architectes', siret: 'SIRET', legal: 'Mentions légales', zone: 'Massy, Palaiseau, Paris, Hauts-de-Seine et Essonne',
     seeService: 'Découvrir le service', viewAll: 'Tous les projets',
     cat: { maison: 'Maison', appartement: 'Appartement', commerce: 'Commerce', interieur: 'Architecture intérieure', concours: 'Concours' } },
   ru: { locale: 'ru_RU', prefix: '/ru', projets: 'proekty', conseils: 'sovety', home: 'Главная', skip: 'Перейти к содержанию',
-    tagline: 'Архитектор · Масси, Франция', projectsTitle: 'Проекты', adviceTitle: 'Советы', similar: 'Похожие проекты',
+    tagline: 'Архитектор DPLG · Масси, Франция', projectsTitle: 'Проекты', adviceTitle: 'Советы', similar: 'Похожие проекты',
     more: 'Читайте также', author: `Алина Пайет, архитектор в Масси (Франция)`, contactLine: 'Есть проект? Давайте обсудим',
     draft: 'Черновик – не опубликован', photo: 'фото', menu: 'Главное меню', crumbs: 'Навигация',
-    langName: 'Русский', ordre: 'Регистрационный № (Ordre des architectes)', siret: 'SIRET', legal: 'Правовая информация', zone: 'Масси, Палезо, Эсон и Иль-де-Франс',
+    langName: 'Русский', ordre: 'Регистрационный № (Ordre des architectes)', siret: 'SIRET', legal: 'Правовая информация', zone: 'Масси, Палезо, Париж, О-де-Сен и Эсон',
     seeService: 'Подробнее об услуге', viewAll: 'Все проекты',
     cat: { maison: 'Дом', appartement: 'Квартира', commerce: 'Коммерческий объект', interieur: 'Интерьер', concours: 'Конкурс' } },
 };
@@ -157,7 +157,7 @@ function links(p, body) {
 // ---------- Données structurées ----------
 function jsonld(p, url) {
   const t = T[p.lang];
-  const person = { '@type': 'Person', name: cfg.name, jobTitle: p.lang === 'ru' ? 'Архитектор' : cfg.jobTitle, url: cfg.baseUrl + '/',
+  const person = { '@type': 'Person', name: cfg.name, jobTitle: p.lang === 'ru' ? 'Архитектор DPLG' : cfg.jobTitle, url: cfg.baseUrl + '/',
     alumniOf: 'École nationale supérieure d’architecture de Versailles', knowsLanguage: cfg.languages };
   if (cfg.sameAs.length) person.sameAs = cfg.sameAs;
   const g = [];

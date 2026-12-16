@@ -10,6 +10,9 @@ Alina : écrivez ici vos demandes et vos réponses, en vrac. Les points traités
 - [ ] Les chiffres de l’ancien site (146 clients, 158 projets…) : à garder ? à mettre à jour ?
 - [ ] Langues parlées avec les clients : le site est maintenant en **français et en russe**. Merci de relire les pages russes (accueil, проекты, услуги, о нас, контакты) : ton, vocabulaire, et l’argument « русскоговорящий архитектор во Франции ».
 - [ ] Les visuels des projets sont surtout des perspectives 3D : pour chaque projet, est-il **réalisé** ? Avez-vous des photos réelles (avant / après) ?
+- [ ] Confirmer l’intitulé exact du diplôme DPLG et l’année 2006 (ENSAV) pour les pages Agence, FAQ et articles.
+- [ ] Confirmer la pratique d’honoraires (forfait, pourcentage, taux horaire) si vous souhaitez l’afficher dans la FAQ et les articles.
+- [ ] Relire les nouveaux brouillons (8 articles FR + 5 articles RU) et les pages FAQ FR/RU avant publication.
 
 ## Projets à confirmer
 - [ ] Publier le projet d’hôtel aux îles Kouriles (Russie, 2022) ? oui / non

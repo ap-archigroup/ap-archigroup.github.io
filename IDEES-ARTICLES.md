@@ -9,16 +9,10 @@ Pour les agents : workflow dans `AGENTS.md` § « Articles à partir d’un simp
 
 - Faut-il un architecte pour une extension de maison à Massy ?
   [architecte-extension-maison · surelevation-maison-massy]
-- Extension de maison : déclaration préalable ou permis de construire ?
-  [permis-de-construire · extension-surelevation-maison-fontenay-aux-roses]
-- À partir de combien de m² l’architecte est-il obligatoire ?
-  [permis-de-construire · surelevation-maison-massy] (seuil des 150 m² de surface de plancher, à vérifier)
 - Combien coûte un architecte pour une extension ou une rénovation ?
   [architecte-extension-maison · renovation-appartement-massy] (honoraires : demander à la cliente sa pratique)
 - Surélever sa maison en Essonne : est-ce possible et à quelles conditions ?
   [architecte-surelevation-maison · surelevation-maison-massy]
-- Combien de temps faut-il pour obtenir un permis de construire à Massy ?
-  [permis-de-construire · reamenagement-maison-palaiseau]
 - Comment lire le PLU de Massy avant d’agrandir sa maison ?
   [permis-de-construire · surelevation-maison-massy]
 - Rénover une maison en meulière à Palaiseau ou Massy : ce qu’il faut savoir
@@ -62,8 +56,6 @@ Pour les agents : workflow dans `AGENTS.md` § « Articles à partir d’un simp
 
 Sujets propres au public russophone (expliquer le système français à quelqu’un qui ne le connaît pas). Fichiers dans `src/ru/conseils/`.
 
-- Как получить разрешение на строительство во Франции (permis de construire)?
-  [services#permis · surelevation-maison-massy]
 - Нужен ли архитектор во Франции для расширения дома?
   [services#extension · extension-maison-piscine-la-celle-saint-cloud]
 - Сколько стоят услуги архитектора во Франции?
@@ -85,7 +77,41 @@ Sujets propres au public russophone (expliquer le système français à quelqu�
 
 ## En relecture
 
-(vide)
+### Français
+
+- Qu’est-ce qu’un architecte DPLG ? Que veut dire DPLG ?
+  aperçu : `/conseils/architecte-dplg/` (brouillon, noindex)
+- Pourquoi faire appel à un architecte à Massy ?
+  aperçu : `/conseils/pourquoi-architecte-massy/` (brouillon, noindex)
+- Pourquoi faire appel à un architecte à Paris ?
+  aperçu : `/conseils/pourquoi-architecte-paris/` (brouillon, noindex)
+- J’ai mon permis de construire : quelle est l’étape suivante ?
+  aperçu : `/conseils/apres-permis-de-construire/` (brouillon, noindex)
+- Quelles sont les étapes pour rénover une maison ?
+  aperçu : `/conseils/etapes-renover-maison/` (brouillon, noindex)
+- À partir de combien de m² l’architecte est-il obligatoire ?
+  [permis-de-construire · surelevation-maison-massy] (seuil des 150 m² de surface de plancher, à vérifier)
+  aperçu : `/conseils/architecte-obligatoire-150-m2/` (brouillon, noindex)
+- Extension de maison : déclaration préalable ou permis de construire ?
+  [permis-de-construire · extension-surelevation-maison-fontenay-aux-roses]
+  aperçu : `/conseils/extension-declaration-prealable-permis/` (brouillon, noindex)
+- Combien de temps faut-il pour obtenir un permis de construire à Massy ?
+  [permis-de-construire · reamenagement-maison-palaiseau]
+  aperçu : `/conseils/delai-permis-construire-massy/` (brouillon, noindex)
+
+### Russe
+
+- Кто такой архитектор DPLG во Франции?
+  aperçu : `/ru/sovety/arhitektor-dplg/` (brouillon, noindex)
+- Что делать после получения permis de construire?
+  aperçu : `/ru/sovety/posle-permisa/` (brouillon, noindex)
+- Какие этапы включает ремонт дома во Франции?
+  aperçu : `/ru/sovety/etapy-remonta-doma/` (brouillon, noindex)
+- Зачем нужен архитектор в Париже и пригородах?
+  aperçu : `/ru/sovety/pochemu-arhitektor-v-parizhe/` (brouillon, noindex)
+- Как получить разрешение на строительство во Франции (permis de construire)?
+  [services#permis · surelevation-maison-massy]
+  aperçu : `/ru/sovety/razreshenie-na-stroitelstvo/` (brouillon, noindex)
 
 ## Publiés
 

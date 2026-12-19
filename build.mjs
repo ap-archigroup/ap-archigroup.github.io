@@ -23,9 +23,9 @@ const T = {
     seeService: 'Découvrir le service', viewAll: 'Tous les projets',
     cat: { maison: 'Maison', appartement: 'Appartement', commerce: 'Commerce', interieur: 'Architecture intérieure', concours: 'Concours' } },
   ru: { locale: 'ru_RU', prefix: '/ru', projets: 'proekty', conseils: 'sovety', home: 'Главная', skip: 'Перейти к содержанию',
-    tagline: 'Архитектор DPLG · Масси, Франция', projectsTitle: 'Проекты', adviceTitle: 'Советы', similar: 'Похожие проекты',
+    tagline: 'Architecte DPLG · Масси, Франция', projectsTitle: 'Проекты', adviceTitle: 'Советы', similar: 'Похожие проекты',
     more: 'Читайте также', author: `Алина Пайет, архитектор в Масси (Франция)`, contactLine: 'Есть проект? Давайте обсудим',
-    draft: 'Черновик – не опубликован', photo: 'фото', menu: 'Главное меню', crumbs: 'Навигация',
+    draft: 'Черновик – не опубликован', photo: 'фото', menu: 'Навигация', crumbs: 'Навигация',
     langName: 'Русский', ordre: 'Регистрационный № (Ordre des architectes)', siret: 'SIRET', legal: 'Правовая информация', zone: 'Масси, Палезо, Париж, О-де-Сен и Эсон',
     seeService: 'Подробнее об услуге', viewAll: 'Все проекты',
     cat: { maison: 'Дом', appartement: 'Квартира', commerce: 'Коммерческий объект', interieur: 'Интерьер', concours: 'Конкурс' } },
@@ -123,7 +123,7 @@ function legends(p) {
 
 // ---------- Blocs ----------
 const meta = p => [p.ville && `${p.ville}${p.departement ? ` (${p.departement})` : ''}`, p.annee, T[p.lang].cat[p.categorie]].filter(Boolean).join(' · ');
-const card = p => (inbound[p.lang + p.key] = (inbound[p.lang + p.key] || 0) + 1, `<li><a href="${href(p)}">${picture(p.image, p.alt || p.title, { sizes: '(min-width:960px) 31vw, (min-width:560px) 48vw, 100vw', square: true })}<span class="card-t">${esc(p.court || p.title)}</span><span class="card-m">${esc(meta(p))}</span></a></li>`);
+const card = p => (inbound[p.lang + p.key] = (inbound[p.lang + p.key] || 0) + 1, `<li><a href="${href(p)}">${images[p.image] ? picture(p.image, p.alt || p.title, { sizes: '(min-width:960px) 31vw, (min-width:560px) 48vw, 100vw', square: true }) : ''}<span class="card-t">${esc(p.court || p.title)}</span><span class="card-m">${esc(meta(p))}</span></a></li>`);
 const projectsOf = (lang, filter) => all.filter(p => p.lang === lang && p.type === 'projet' && live(p) && filter(p))
   .sort((a, b) => a.order - b.order || String(b.annee || '').localeCompare(String(a.annee || '')));
 const articlesOf = lang => all.filter(p => p.lang === lang && p.type === 'article' && live(p)).sort((a, b) => String(b.date).localeCompare(String(a.date)));
@@ -163,7 +163,7 @@ function jsonld(p, url) {
   const g = [];
   if (p.type === 'page' && (p.key === 'accueil' || p.key === 'contact')) {
     const biz = { '@context': 'https://schema.org', '@type': 'ProfessionalService', '@id': cfg.baseUrl + '/#agence',
-      name: `${cfg.brand} – ${cfg.name}, ${p.lang === 'ru' ? 'архитектор' : 'architecte'}`, description: p.description, url, inLanguage: p.lang,
+      name: `${cfg.brand} – ${cfg.name}, ${p.lang === 'ru' ? 'архитектор' : 'архитектор'}`, description: p.description, url, inLanguage: p.lang,
       telephone: '+33' + cfg.phone.replace(/\s/g, '').slice(1), email: cfg.email, image: abs('/img/og-default.jpg'),
       address: { '@type': 'PostalAddress', streetAddress: cfg.address, postalCode: cfg.postalCode, addressLocality: cfg.city, addressRegion: cfg.region, addressCountry: 'FR' },
       areaServed: cfg.areaServed.map(name => ({ '@type': 'City', name })), knowsLanguage: cfg.languages, founder: person };
